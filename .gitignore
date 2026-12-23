@@ -1,0 +1,12 @@
+node_modules/
+dist/
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+.idea/
+.vscode/
+
+pollinations.txt

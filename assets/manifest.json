@@ -1,0 +1,1608 @@
+{
+  "version": 1,
+  "generatedBy": "tools/generate-assets/build-manifest.mjs",
+  "baseUrl": "https://gen.pollinations.ai",
+  "notes": [
+    "Secret key is read only by tools/generate-assets/generate.mjs from the key file at the repo root at build time; it is never written here.",
+    "Characters share one seed and one locked design description per character across all poses for visual consistency.",
+    "Music: only 3 reusable loops are generated (music-main for ground/level, music-boss, music-victory); per-level loops are not generated and levels reuse music-main with different volume/intensity.",
+    "Bosses: 9 level bosses plus the final boss Nucleo in 3 phase variants (boss-10-nucleus-phase1/2/3), one boss theme per level.",
+    "Audio generation is expensive/slow, so the full run is gated behind the 4-asset validation batch; see generate.mjs --only.",
+    "Fallback models are tried in order when the primary model fails; the model that succeeded is recorded on the entry as modelUsed."
+  ],
+  "assets": [
+    {
+      "id": "vega-idle",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Vega, a balanced resistance fighter: short dark bob haircut, teal armored jacket with orange trim, orange-tinted visor goggles, light grey shoulder armor, dark cargo pants, brown boots, holding a compact futuristic rifle, standing alert in a relaxed idle stance, feet apart, weapon held ready at waist height. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 1001,
+      "file": "vega-idle.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 41063
+    },
+    {
+      "id": "vega-run1",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Vega, a balanced resistance fighter: short dark bob haircut, teal armored jacket with orange trim, orange-tinted visor goggles, light grey shoulder armor, dark cargo pants, brown boots, holding a compact futuristic rifle, mid-run stride, one leg extended forward, one leg trailing, arms pumping, dynamic running pose. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 1001,
+      "file": "vega-run1.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 44398
+    },
+    {
+      "id": "vega-run2",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Vega, a balanced resistance fighter: short dark bob haircut, teal armored jacket with orange trim, orange-tinted visor goggles, light grey shoulder armor, dark cargo pants, brown boots, holding a compact futuristic rifle, mid-run stride, opposite leg extended forward, other leg trailing, dynamic running pose. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 1001,
+      "file": "vega-run2.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 42596
+    },
+    {
+      "id": "vega-jump",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Vega, a balanced resistance fighter: short dark bob haircut, teal armored jacket with orange trim, orange-tinted visor goggles, light grey shoulder armor, dark cargo pants, brown boots, holding a compact futuristic rifle, airborne jumping pose, knees bent, arms raised slightly, legs tucked. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 1001,
+      "file": "vega-jump.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 43583
+    },
+    {
+      "id": "vega-fall",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Vega, a balanced resistance fighter: short dark bob haircut, teal armored jacket with orange trim, orange-tinted visor goggles, light grey shoulder armor, dark cargo pants, brown boots, holding a compact futuristic rifle, descending pose, arms out for balance, legs slightly bent, falling downward. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 1001,
+      "file": "vega-fall.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 43287
+    },
+    {
+      "id": "vega-shoot",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Vega, a balanced resistance fighter: short dark bob haircut, teal armored jacket with orange trim, orange-tinted visor goggles, light grey shoulder armor, dark cargo pants, brown boots, holding a compact futuristic rifle, firing pose, leaning forward, aiming weapon straight ahead with both hands. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 1001,
+      "file": "vega-shoot.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 46411
+    },
+    {
+      "id": "vega-hurt",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Vega, a balanced resistance fighter: short dark bob haircut, teal armored jacket with orange trim, orange-tinted visor goggles, light grey shoulder armor, dark cargo pants, brown boots, holding a compact futuristic rifle, recoiling hurt pose, torso twisted back, one hand clutching the chest, grimacing. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 1001,
+      "file": "vega-hurt.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 44785
+    },
+    {
+      "id": "vega-dead",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Vega, a balanced resistance fighter: short dark bob haircut, teal armored jacket with orange trim, orange-tinted visor goggles, light grey shoulder armor, dark cargo pants, brown boots, holding a compact futuristic rifle, lying flat on the ground, defeated, weapon dropped beside, motionless. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 1001,
+      "file": "vega-dead.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 51880
+    },
+    {
+      "id": "torvo-idle",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Torvo, a heavy tank soldier: bald muscular man with a short dark beard and scar on his left cheek, heavy red-orange powered plating, bulky armored shoulders, dark olive uniform underneath, huge two-handed rocket launcher on his back, standing alert in a relaxed idle stance, feet apart, weapon held ready at waist height. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 2002,
+      "file": "torvo-idle.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 49369
+    },
+    {
+      "id": "torvo-run1",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Torvo, a heavy tank soldier: bald muscular man with a short dark beard and scar on his left cheek, heavy red-orange powered plating, bulky armored shoulders, dark olive uniform underneath, huge two-handed rocket launcher on his back, mid-run stride, one leg extended forward, one leg trailing, arms pumping, dynamic running pose. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 2002,
+      "file": "torvo-run1.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 43840
+    },
+    {
+      "id": "torvo-run2",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Torvo, a heavy tank soldier: bald muscular man with a short dark beard and scar on his left cheek, heavy red-orange powered plating, bulky armored shoulders, dark olive uniform underneath, huge two-handed rocket launcher on his back, mid-run stride, opposite leg extended forward, other leg trailing, dynamic running pose. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 2002,
+      "file": "torvo-run2.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 41821
+    },
+    {
+      "id": "torvo-jump",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Torvo, a heavy tank soldier: bald muscular man with a short dark beard and scar on his left cheek, heavy red-orange powered plating, bulky armored shoulders, dark olive uniform underneath, huge two-handed rocket launcher on his back, airborne jumping pose, knees bent, arms raised slightly, legs tucked. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 2002,
+      "file": "torvo-jump.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 49078
+    },
+    {
+      "id": "torvo-fall",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Torvo, a heavy tank soldier: bald muscular man with a short dark beard and scar on his left cheek, heavy red-orange powered plating, bulky armored shoulders, dark olive uniform underneath, huge two-handed rocket launcher on his back, descending pose, arms out for balance, legs slightly bent, falling downward. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 2002,
+      "file": "torvo-fall.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 44914
+    },
+    {
+      "id": "torvo-shoot",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Torvo, a heavy tank soldier: bald muscular man with a short dark beard and scar on his left cheek, heavy red-orange powered plating, bulky armored shoulders, dark olive uniform underneath, huge two-handed rocket launcher on his back, firing pose, leaning forward, aiming weapon straight ahead with both hands. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 2002,
+      "file": "torvo-shoot.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 52909
+    },
+    {
+      "id": "torvo-hurt",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Torvo, a heavy tank soldier: bald muscular man with a short dark beard and scar on his left cheek, heavy red-orange powered plating, bulky armored shoulders, dark olive uniform underneath, huge two-handed rocket launcher on his back, recoiling hurt pose, torso twisted back, one hand clutching the chest, grimacing. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 2002,
+      "file": "torvo-hurt.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 53598
+    },
+    {
+      "id": "torvo-dead",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Torvo, a heavy tank soldier: bald muscular man with a short dark beard and scar on his left cheek, heavy red-orange powered plating, bulky armored shoulders, dark olive uniform underneath, huge two-handed rocket launcher on his back, lying flat on the ground, defeated, weapon dropped beside, motionless. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 2002,
+      "file": "torvo-dead.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 58542
+    },
+    {
+      "id": "farero-idle",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Farero, a fast scout: long blonde ponytail, cyan scarf flowing behind, slim navy-blue and white armored suit with glowing cyan chest light, light grey boots, dual small blasters held low, standing alert in a relaxed idle stance, feet apart, weapon held ready at waist height. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 3003,
+      "file": "farero-idle.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 46421
+    },
+    {
+      "id": "farero-run1",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Farero, a fast scout: long blonde ponytail, cyan scarf flowing behind, slim navy-blue and white armored suit with glowing cyan chest light, light grey boots, dual small blasters held low, mid-run stride, one leg extended forward, one leg trailing, arms pumping, dynamic running pose. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 3003,
+      "file": "farero-run1.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 49593
+    },
+    {
+      "id": "farero-run2",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Farero, a fast scout: long blonde ponytail, cyan scarf flowing behind, slim navy-blue and white armored suit with glowing cyan chest light, light grey boots, dual small blasters held low, mid-run stride, opposite leg extended forward, other leg trailing, dynamic running pose. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 3003,
+      "file": "farero-run2.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 51679
+    },
+    {
+      "id": "farero-jump",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Farero, a fast scout: long blonde ponytail, cyan scarf flowing behind, slim navy-blue and white armored suit with glowing cyan chest light, light grey boots, dual small blasters held low, airborne jumping pose, knees bent, arms raised slightly, legs tucked. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 3003,
+      "file": "farero-jump.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 38979
+    },
+    {
+      "id": "farero-fall",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Farero, a fast scout: long blonde ponytail, cyan scarf flowing behind, slim navy-blue and white armored suit with glowing cyan chest light, light grey boots, dual small blasters held low, descending pose, arms out for balance, legs slightly bent, falling downward. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 3003,
+      "file": "farero-fall.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 45376
+    },
+    {
+      "id": "farero-shoot",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Farero, a fast scout: long blonde ponytail, cyan scarf flowing behind, slim navy-blue and white armored suit with glowing cyan chest light, light grey boots, dual small blasters held low, firing pose, leaning forward, aiming weapon straight ahead with both hands. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 3003,
+      "file": "farero-shoot.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 56831
+    },
+    {
+      "id": "farero-hurt",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Farero, a fast scout: long blonde ponytail, cyan scarf flowing behind, slim navy-blue and white armored suit with glowing cyan chest light, light grey boots, dual small blasters held low, recoiling hurt pose, torso twisted back, one hand clutching the chest, grimacing. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 3003,
+      "file": "farero-hurt.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 52594
+    },
+    {
+      "id": "farero-dead",
+      "kind": "image",
+      "category": "characters",
+      "prompt": "Farero, a fast scout: long blonde ponytail, cyan scarf flowing behind, slim navy-blue and white armored suit with glowing cyan chest light, light grey boots, dual small blasters held low, lying flat on the ground, defeated, weapon dropped beside, motionless. single full-body character sprite, side view facing right, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 3003,
+      "file": "farero-dead.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 59913
+    },
+    {
+      "id": "bg-01-jungle",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "dense tropical jungle at dawn, giant ferns and mossy stone ruins, shafts of golden light through misty canopy, a clear dirt path through the undergrowth, layered parallax depth, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4107,
+      "file": "bg-01-jungle.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 246196
+    },
+    {
+      "id": "bg-02-destroyed-city",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "destroyed neon city at dusk, collapsed skyscrapers, fires and smoke, flickering street lamps, rubble-strewn streets, rescue drones in the distance, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4114,
+      "file": "bg-02-destroyed-city.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 197812
+    },
+    {
+      "id": "bg-03-caverns",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "vast underground caverns with glowing cyan crystals, hanging stalactites, rock platforms and floating stone shelves, torch-lit tunnels receding into darkness, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4121,
+      "file": "bg-03-caverns.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 163092
+    },
+    {
+      "id": "bg-04-military-base",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "abandoned military base at night, concrete barracks and watchtowers, floodlights, sandbag emplacements, crashed transport aircraft, fog and searchlights, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4128,
+      "file": "bg-04-military-base.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 104780
+    },
+    {
+      "id": "bg-05-desert",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "sandy desert canyon at sunset, mesas and rock arches, wrecked armored vehicles half-buried in sand, heat haze and dust storms on the horizon, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4135,
+      "file": "bg-05-desert.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 159732
+    },
+    {
+      "id": "bg-06-snow-mountain",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "snow-covered mountain pass in a blizzard, icy peaks, frozen waterfall, pine trees bent under snow, slippery ice path, cold blue and white palette with neon accents, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4142,
+      "file": "bg-06-snow-mountain.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 244611
+    },
+    {
+      "id": "bg-07-factory",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "huge industrial factory interior, conveyor belts and giant pipes, molten metal channels, robotic arms, hanging chains and warning lights, sparks in the air, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4149,
+      "file": "bg-07-factory.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 208009
+    },
+    {
+      "id": "bg-08-laboratory",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "high-tech orbital defense laboratory, glass containment tanks with glowing green specimens, control consoles and holographic screens, sterile white and teal interior with red alarm lights, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4156,
+      "file": "bg-08-laboratory.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 244112
+    },
+    {
+      "id": "bg-09-spaceship",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "interior of a vast spaceship corridor, starfield visible through huge windows, glowing engine conduits, crew stations and docking bays, reduced-gravity floating debris, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4163,
+      "file": "bg-09-spaceship.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 247943
+    },
+    {
+      "id": "bg-10-final-fortress",
+      "kind": "image",
+      "category": "backgrounds",
+      "prompt": "final orbital fortress command chamber, massive central core reactor, battle stations and energy shields, dark metal and glowing orange cores, storm clouds outside the viewports, painted panoramic side-scrolling platform game background, no characters. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 4170,
+      "file": "bg-10-final-fortress.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 214313
+    },
+    {
+      "id": "enemy-grunt",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "standard resistance soldier enemy, grey-green infantry armor, short rifle, hostile stance, walking side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5177,
+      "file": "enemy-grunt.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 26495
+    },
+    {
+      "id": "enemy-grunt-elite",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "elite variant of the resistance soldier enemy, black and red heavy infantry armor, longer assault rifle, sunglasses, walking side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5184,
+      "file": "enemy-grunt-elite.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 37048
+    },
+    {
+      "id": "enemy-crawler",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "low quadruped crawler enemy, segmented dark metal body with four clawed legs, glowing red eye sensor, side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5191,
+      "file": "enemy-crawler.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 30099
+    },
+    {
+      "id": "enemy-crawler-fast",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "small fast crawler enemy variant, compact orange and black body, six thin legs, glowing yellow eye sensor, side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5198,
+      "file": "enemy-crawler-fast.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 20968
+    },
+    {
+      "id": "enemy-turret",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "fixed gun turret on a concrete base, rotating twin cannon barrel, cable conduits, frontal three-quarter view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5205,
+      "file": "enemy-turret.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 27721
+    },
+    {
+      "id": "enemy-turret-aa",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "anti-air turret variant, tall tripod mount with a single long upward-angled cannon, radar dish on top, side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5212,
+      "file": "enemy-turret-aa.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 28210
+    },
+    {
+      "id": "enemy-drone",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "flying combat drone, round hover body with a single red camera eye and small cannon, rotor disc on top, side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5219,
+      "file": "enemy-drone.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 27828
+    },
+    {
+      "id": "enemy-drone-heavy",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "heavy flying drone variant, bulky hexagonal armored body, twin cannons and shield plates, side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5226,
+      "file": "enemy-drone-heavy.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 29373
+    },
+    {
+      "id": "enemy-sniper",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "long-range sniper enemy in a ghillie-style cloak, very long scoped rifle, crouched side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5233,
+      "file": "enemy-sniper.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 43547
+    },
+    {
+      "id": "enemy-sniper-elite",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "elite sniper enemy variant, sleek black suit with a glowing green visor, long plasma rifle, crouched side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5240,
+      "file": "enemy-sniper-elite.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 38838
+    },
+    {
+      "id": "enemy-heavy",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "armored heavy enemy, huge broad soldier in bulky grey battle armor, massive minigun, slow heavy stance, side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5247,
+      "file": "enemy-heavy.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 48285
+    },
+    {
+      "id": "enemy-kamikaze",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "kamikaze exploder enemy, small hunched robot covered in blinking red explosive packs, side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5254,
+      "file": "enemy-kamikaze.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 34816
+    },
+    {
+      "id": "enemy-artillery",
+      "kind": "image",
+      "category": "enemies",
+      "prompt": "artillery enemy on a tracked base lobbing arcing mortar shells, long angled mortar tube, side view. Single enemy game sprite, plain solid flat light-grey background, centered, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 5261,
+      "file": "enemy-artillery.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 29596
+    },
+    {
+      "id": "boss-01-jungle",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "giant vine-spider plant boss, thorny trunk body with leaf blades and glowing orange flower core, eight grasping root legs, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6268,
+      "file": "boss-01-jungle.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 133697
+    },
+    {
+      "id": "boss-02-city",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "rooftop mech gunner boss, large humanoid walker mech with a long cannon arm, city skyline behind it, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6275,
+      "file": "boss-02-city.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 123279
+    },
+    {
+      "id": "boss-03-cavern",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "crystal golem boss, hulking rock giant made of glowing cyan crystals, jagged crystal arms, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6282,
+      "file": "boss-03-cavern.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 156192
+    },
+    {
+      "id": "boss-04-military",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "tank exosuit boss, armored quadruped war machine with a rotating turret and missile racks, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6289,
+      "file": "boss-04-military.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 134853
+    },
+    {
+      "id": "boss-05-desert",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "sand worm mech boss, segmented serpentine war machine emerging from sand with a drill head and laser eyes, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6296,
+      "file": "boss-05-desert.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 113092
+    },
+    {
+      "id": "boss-06-snow",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "frost ice golem boss, towering figure of ice and snow with frozen sword arms and a glowing blue core, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6303,
+      "file": "boss-06-snow.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 107054
+    },
+    {
+      "id": "boss-07-factory",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "conveyor robot titan boss, huge industrial automaton with piston arms and a furnace chest, sparks falling, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6310,
+      "file": "boss-07-factory.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 122314
+    },
+    {
+      "id": "boss-08-laboratory",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "mutant bio-mech boss, biomechanical horror with glowing green veins, extra arms and a glass containment core, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6317,
+      "file": "boss-08-laboratory.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 134679
+    },
+    {
+      "id": "boss-09-spaceship",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "orbital defense platform boss, massive hovering battleship turret with shield generators and energy cannons, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6324,
+      "file": "boss-09-spaceship.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 78478
+    },
+    {
+      "id": "boss-10-nucleus-phase1",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "Nucleo, final boss phase one: a floating spherical orbital AI core with a calm glowing blue eye and smooth chrome rings, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6331,
+      "file": "boss-10-nucleus-phase1.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 62349
+    },
+    {
+      "id": "boss-10-nucleus-phase2",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "Nucleo, final boss phase two: cracked burning AI core, glowing orange cracks, broken rings and sparking tendrils, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6338,
+      "file": "boss-10-nucleus-phase2.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 107301
+    },
+    {
+      "id": "boss-10-nucleus-phase3",
+      "kind": "image",
+      "category": "bosses",
+      "prompt": "Nucleo, final boss phase three: giant multi-armed final form of the AI core, multiple glowing red eyes, huge weapon arms and a fractured halo ring, side view. Single large boss game sprite, plain solid flat light-grey background, centered, full body visible, crisp edges, suitable for background keying. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 1024,
+      "height": 768,
+      "seed": 6345,
+      "file": "boss-10-nucleus-phase3.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 163121
+    },
+    {
+      "id": "weapon-conventional",
+      "kind": "image",
+      "category": "weapons",
+      "prompt": "conventional energy rifle weapon pickup icon, centered icon on plain solid flat dark background, retro-neon glow, high detail. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 7352,
+      "file": "weapon-conventional.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 17819
+    },
+    {
+      "id": "weapon-multishot",
+      "kind": "image",
+      "category": "weapons",
+      "prompt": "multishot scatter blaster weapon pickup icon firing three parallel bolts, centered icon on plain solid flat dark background, retro-neon glow, high detail. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 7359,
+      "file": "weapon-multishot.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 19948
+    },
+    {
+      "id": "weapon-laser",
+      "kind": "image",
+      "category": "weapons",
+      "prompt": "laser cannon weapon pickup icon with a glowing beam emitter, centered icon on plain solid flat dark background, retro-neon glow, high detail. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 7366,
+      "file": "weapon-laser.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 25137
+    },
+    {
+      "id": "weapon-flamethrower",
+      "kind": "image",
+      "category": "weapons",
+      "prompt": "flamethrower weapon pickup icon with a fuel tank and nozzle, centered icon on plain solid flat dark background, retro-neon glow, high detail. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 7373,
+      "file": "weapon-flamethrower.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 25867
+    },
+    {
+      "id": "weapon-rocket",
+      "kind": "image",
+      "category": "weapons",
+      "prompt": "rocket launcher weapon pickup icon with a large tube and rocket, centered icon on plain solid flat dark background, retro-neon glow, high detail. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 7380,
+      "file": "weapon-rocket.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 24408
+    },
+    {
+      "id": "powerup-speed",
+      "kind": "image",
+      "category": "powerups",
+      "prompt": "speed powerup icon: glowing cyan running boots with motion trails, centered icon on plain solid flat dark background, retro-neon glow, high detail. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 8387,
+      "file": "powerup-speed.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 37329
+    },
+    {
+      "id": "powerup-shield",
+      "kind": "image",
+      "category": "powerups",
+      "prompt": "shield powerup icon: glowing blue energy shield bubble with a hexagonal ring, centered icon on plain solid flat dark background, retro-neon glow, high detail. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 8394,
+      "file": "powerup-shield.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 46566
+    },
+    {
+      "id": "powerup-extra-life",
+      "kind": "image",
+      "category": "powerups",
+      "prompt": "extra life powerup icon: glowing pink heart with a white star inside, centered icon on plain solid flat dark background, retro-neon glow, high detail. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 512,
+      "height": 512,
+      "seed": 8401,
+      "file": "powerup-extra-life.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 23649
+    },
+    {
+      "id": "ui-logo",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Title logo art for the video game ORBITA CERO, bold stylized retro-neon letters with a glowing orbital ring and satellite emblem, dark space background, clean vector-like lettering. No other text.",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 2048,
+      "height": 1024,
+      "seed": 9408,
+      "file": "ui-logo.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 119214
+    },
+    {
+      "id": "ui-icon-01-jungle",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a jungle leaf, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9515,
+      "file": "ui-icon-01-jungle.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 12944
+    },
+    {
+      "id": "ui-icon-02-city",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a burning city skyscraper, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9522,
+      "file": "ui-icon-02-city.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 10026
+    },
+    {
+      "id": "ui-icon-03-cavern",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a glowing crystal, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9529,
+      "file": "ui-icon-03-cavern.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 8470
+    },
+    {
+      "id": "ui-icon-04-base",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a military watchtower, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9536,
+      "file": "ui-icon-04-base.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 13866
+    },
+    {
+      "id": "ui-icon-05-desert",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a desert sun over dunes, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9543,
+      "file": "ui-icon-05-desert.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 8680
+    },
+    {
+      "id": "ui-icon-06-snow",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a snowflake over mountain, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9550,
+      "file": "ui-icon-06-snow.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 13158
+    },
+    {
+      "id": "ui-icon-07-factory",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a industrial gear, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9557,
+      "file": "ui-icon-07-factory.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 15601
+    },
+    {
+      "id": "ui-icon-08-lab",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a laboratory flask, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9564,
+      "file": "ui-icon-08-lab.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 8377
+    },
+    {
+      "id": "ui-icon-09-spaceship",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a spaceship, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9571,
+      "file": "ui-icon-09-spaceship.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 9420
+    },
+    {
+      "id": "ui-icon-10-fortress",
+      "kind": "image",
+      "category": "ui",
+      "prompt": "Small level select icon of a orbital fortress, simple bold silhouette, retro-neon glow, centered on plain solid dark background. retro-neon palette, high-resolution clean HD game art, original design, no text, no watermark",
+      "model": "black-forest-labs/flux.1-schnell",
+      "fallbackModels": [
+        "black-forest-labs/flux.1.1-pro",
+        "black-forest-labs/flux.2-flex"
+      ],
+      "width": 256,
+      "height": 256,
+      "seed": 9578,
+      "file": "ui-icon-10-fortress.jpg",
+      "status": "done",
+      "modelUsed": "black-forest-labs/flux.1-schnell",
+      "bytes": 11972
+    },
+    {
+      "id": "music-main",
+      "kind": "audio",
+      "category": "music",
+      "prompt": "Retro 8-bit synth chiptune loop for a side-scrolling run and gun game, driving bass line, energetic percussion, synth lead melody, jungle adventure theme, upbeat and heroic, seamless loop, no vocals",
+      "model": "elevenlabs/music-v2.5",
+      "fallbackModels": [
+        "elevenlabs/music-v2",
+        "google/lyria-3.5"
+      ],
+      "file": "music-main.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/music-v2.5",
+      "bytes": 2880620
+    },
+    {
+      "id": "music-boss",
+      "kind": "audio",
+      "category": "music",
+      "prompt": "Intense retro boss battle theme for a run and gun game, aggressive distorted synth bass, fast drums, dark minor-key lead, tense and dramatic, seamless loop, no vocals",
+      "model": "elevenlabs/music-v2.5",
+      "fallbackModels": [
+        "elevenlabs/music-v2",
+        "google/lyria-3.5"
+      ],
+      "file": "music-boss.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/music-v2.5",
+      "bytes": 3600620
+    },
+    {
+      "id": "music-victory",
+      "kind": "audio",
+      "category": "music",
+      "prompt": "Triumphant retro victory fanfare loop for a run and gun game, bright synth brass melody, celebratory arpeggios, heroic ending theme, seamless loop, no vocals",
+      "model": "elevenlabs/music-v2.5",
+      "fallbackModels": [
+        "elevenlabs/music-v2",
+        "google/lyria-3.5"
+      ],
+      "file": "music-victory.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/music-v2.5",
+      "bytes": 360620
+    },
+    {
+      "id": "sfx-shoot",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "short laser gunshot sound effect, sharp zap with a brief metallic click, arcade retro style, dry, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-shoot.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 17179
+    },
+    {
+      "id": "sfx-explosion",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "big explosion sound effect, deep boom with rumbling debris and a decaying tail, arcade retro style, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-explosion.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 97009
+    },
+    {
+      "id": "sfx-jump",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "short cartoon jump whoosh sound effect, quick upward swoosh, arcade retro style, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-jump.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 17179
+    },
+    {
+      "id": "sfx-hurt",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "short hurt thud sound effect, blunt impact with a low metallic ring, arcade retro style, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-hurt.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 17179
+    },
+    {
+      "id": "sfx-death",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "character death sound effect, descending slide whistle with a heavy thud landing, arcade retro style, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-death.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 65244
+    },
+    {
+      "id": "sfx-powerup",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "happy powerup pickup chime sound effect, ascending bright arpeggio blips, arcade retro style, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-powerup.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 48944
+    },
+    {
+      "id": "sfx-checkpoint",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "checkpoint reached sound effect, warm bell chime with a soft echo, arcade retro style, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-checkpoint.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 48944
+    },
+    {
+      "id": "sfx-gameover",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "game over sound effect, slow descending sad synth tones with a final low note, arcade retro style, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-gameover.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 65244
+    },
+    {
+      "id": "sfx-victory",
+      "kind": "audio",
+      "category": "sfx",
+      "prompt": "short victory fanfare sound effect, triumphant three-note brass stab with sparkle, arcade retro style, no music",
+      "model": "elevenlabs/eleven-text-to-sound-v3",
+      "fallbackModels": [
+        "elevenlabs/eleven-text-to-sound-v2",
+        "stability-ai/stable-audio-3",
+        "sonilo/sonilo-1.1-sfx"
+      ],
+      "file": "sfx-victory.mp3",
+      "status": "done",
+      "modelUsed": "elevenlabs/eleven-text-to-sound-v3",
+      "bytes": 48944
+    }
+  ]
+}
