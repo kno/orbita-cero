@@ -27,7 +27,7 @@ export class MenuScene extends BaseScene {
   }
 
   create(): void {
-    addBackgroundImage(this, 'ui-logo');
+    addBackgroundImage(this, 'ui-gradient-fallback');
     if (this.textures.exists('ui-logo')) {
       this.add
         .image(GAME_WIDTH / 2, 170, 'ui-logo')

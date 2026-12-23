@@ -261,10 +261,10 @@ export class LevelScene extends BaseScene {
     this.wireLevelEvents();
 
     this.events.once('shutdown', () => {
-      this.events.off(LEVEL_PAUSED_EVENT, this.onLevelPaused);
-      this.events.off(LEVEL_RESUMED_EVENT, this.onLevelResumed);
-      this.events.off(LEVEL_GAME_OVER_EVENT, this.onLevelGameOver);
-      this.events.off(LEVEL_VICTORY_EVENT, this.onLevelVictory);
+      this.events.off(LEVEL_PAUSED_EVENT, this.onLevelPaused, this);
+      this.events.off(LEVEL_RESUMED_EVENT, this.onLevelResumed, this);
+      this.events.off(LEVEL_GAME_OVER_EVENT, this.onLevelGameOver, this);
+      this.events.off(LEVEL_VICTORY_EVENT, this.onLevelVictory, this);
       this.destructibles?.destroy();
       this.destructibles = null;
       this.konamiHandle?.destroy();
@@ -677,10 +677,10 @@ export class LevelScene extends BaseScene {
   // resumes the level. Handlers are bound once per create() and removed
   // on shutdown above.
   private wireLevelEvents(): void {
-    this.events.on(LEVEL_PAUSED_EVENT, this.onLevelPaused);
-    this.events.on(LEVEL_RESUMED_EVENT, this.onLevelResumed);
-    this.events.on(LEVEL_GAME_OVER_EVENT, this.onLevelGameOver);
-    this.events.on(LEVEL_VICTORY_EVENT, this.onLevelVictory);
+    this.events.on(LEVEL_PAUSED_EVENT, this.onLevelPaused, this);
+    this.events.on(LEVEL_RESUMED_EVENT, this.onLevelResumed, this);
+    this.events.on(LEVEL_GAME_OVER_EVENT, this.onLevelGameOver, this);
+    this.events.on(LEVEL_VICTORY_EVENT, this.onLevelVictory, this);
   }
 
   private onLevelGameOver(payload: { level?: number }): void {
