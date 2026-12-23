@@ -24,7 +24,7 @@
       "width": 512,
       "height": 512,
       "seed": 1001,
-      "file": "vega-idle.jpg",
+      "file": "vega-idle.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 41063
@@ -42,7 +42,7 @@
       "width": 512,
       "height": 512,
       "seed": 1001,
-      "file": "vega-run1.jpg",
+      "file": "vega-run1.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 44398
@@ -60,7 +60,7 @@
       "width": 512,
       "height": 512,
       "seed": 1001,
-      "file": "vega-run2.jpg",
+      "file": "vega-run2.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 42596
@@ -78,7 +78,7 @@
       "width": 512,
       "height": 512,
       "seed": 1001,
-      "file": "vega-jump.jpg",
+      "file": "vega-jump.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 43583
@@ -96,7 +96,7 @@
       "width": 512,
       "height": 512,
       "seed": 1001,
-      "file": "vega-fall.jpg",
+      "file": "vega-fall.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 43287
@@ -114,7 +114,7 @@
       "width": 512,
       "height": 512,
       "seed": 1001,
-      "file": "vega-shoot.jpg",
+      "file": "vega-shoot.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 46411
@@ -132,7 +132,7 @@
       "width": 512,
       "height": 512,
       "seed": 1001,
-      "file": "vega-hurt.jpg",
+      "file": "vega-hurt.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 44785
@@ -150,7 +150,7 @@
       "width": 512,
       "height": 512,
       "seed": 1001,
-      "file": "vega-dead.jpg",
+      "file": "vega-dead.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 51880
@@ -168,7 +168,7 @@
       "width": 512,
       "height": 512,
       "seed": 2002,
-      "file": "torvo-idle.jpg",
+      "file": "torvo-idle.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 49369
@@ -186,7 +186,7 @@
       "width": 512,
       "height": 512,
       "seed": 2002,
-      "file": "torvo-run1.jpg",
+      "file": "torvo-run1.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 43840
@@ -204,7 +204,7 @@
       "width": 512,
       "height": 512,
       "seed": 2002,
-      "file": "torvo-run2.jpg",
+      "file": "torvo-run2.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 41821
@@ -222,7 +222,7 @@
       "width": 512,
       "height": 512,
       "seed": 2002,
-      "file": "torvo-jump.jpg",
+      "file": "torvo-jump.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 49078
@@ -240,7 +240,7 @@
       "width": 512,
       "height": 512,
       "seed": 2002,
-      "file": "torvo-fall.jpg",
+      "file": "torvo-fall.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 44914
@@ -258,7 +258,7 @@
       "width": 512,
       "height": 512,
       "seed": 2002,
-      "file": "torvo-shoot.jpg",
+      "file": "torvo-shoot.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 52909
@@ -276,7 +276,7 @@
       "width": 512,
       "height": 512,
       "seed": 2002,
-      "file": "torvo-hurt.jpg",
+      "file": "torvo-hurt.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 53598
@@ -294,7 +294,7 @@
       "width": 512,
       "height": 512,
       "seed": 2002,
-      "file": "torvo-dead.jpg",
+      "file": "torvo-dead.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 58542
@@ -312,7 +312,7 @@
       "width": 512,
       "height": 512,
       "seed": 3003,
-      "file": "farero-idle.jpg",
+      "file": "farero-idle.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 46421
@@ -330,7 +330,7 @@
       "width": 512,
       "height": 512,
       "seed": 3003,
-      "file": "farero-run1.jpg",
+      "file": "farero-run1.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 49593
@@ -348,7 +348,7 @@
       "width": 512,
       "height": 512,
       "seed": 3003,
-      "file": "farero-run2.jpg",
+      "file": "farero-run2.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 51679
@@ -366,7 +366,7 @@
       "width": 512,
       "height": 512,
       "seed": 3003,
-      "file": "farero-jump.jpg",
+      "file": "farero-jump.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 38979
@@ -384,7 +384,7 @@
       "width": 512,
       "height": 512,
       "seed": 3003,
-      "file": "farero-fall.jpg",
+      "file": "farero-fall.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 45376
@@ -402,7 +402,7 @@
       "width": 512,
       "height": 512,
       "seed": 3003,
-      "file": "farero-shoot.jpg",
+      "file": "farero-shoot.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 56831
@@ -420,7 +420,7 @@
       "width": 512,
       "height": 512,
       "seed": 3003,
-      "file": "farero-hurt.jpg",
+      "file": "farero-hurt.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 52594
@@ -438,7 +438,7 @@
       "width": 512,
       "height": 512,
       "seed": 3003,
-      "file": "farero-dead.jpg",
+      "file": "farero-dead.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 59913
@@ -636,7 +636,7 @@
       "width": 512,
       "height": 512,
       "seed": 5177,
-      "file": "enemy-grunt.jpg",
+      "file": "enemy-grunt.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 26495
@@ -654,7 +654,7 @@
       "width": 512,
       "height": 512,
       "seed": 5184,
-      "file": "enemy-grunt-elite.jpg",
+      "file": "enemy-grunt-elite.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 37048
@@ -672,7 +672,7 @@
       "width": 512,
       "height": 512,
       "seed": 5191,
-      "file": "enemy-crawler.jpg",
+      "file": "enemy-crawler.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 30099
@@ -690,7 +690,7 @@
       "width": 512,
       "height": 512,
       "seed": 5198,
-      "file": "enemy-crawler-fast.jpg",
+      "file": "enemy-crawler-fast.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 20968
@@ -708,7 +708,7 @@
       "width": 512,
       "height": 512,
       "seed": 5205,
-      "file": "enemy-turret.jpg",
+      "file": "enemy-turret.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 27721
@@ -726,7 +726,7 @@
       "width": 512,
       "height": 512,
       "seed": 5212,
-      "file": "enemy-turret-aa.jpg",
+      "file": "enemy-turret-aa.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 28210
@@ -744,7 +744,7 @@
       "width": 512,
       "height": 512,
       "seed": 5219,
-      "file": "enemy-drone.jpg",
+      "file": "enemy-drone.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 27828
@@ -762,7 +762,7 @@
       "width": 512,
       "height": 512,
       "seed": 5226,
-      "file": "enemy-drone-heavy.jpg",
+      "file": "enemy-drone-heavy.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 29373
@@ -780,7 +780,7 @@
       "width": 512,
       "height": 512,
       "seed": 5233,
-      "file": "enemy-sniper.jpg",
+      "file": "enemy-sniper.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 43547
@@ -798,7 +798,7 @@
       "width": 512,
       "height": 512,
       "seed": 5240,
-      "file": "enemy-sniper-elite.jpg",
+      "file": "enemy-sniper-elite.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 38838
@@ -816,7 +816,7 @@
       "width": 512,
       "height": 512,
       "seed": 5247,
-      "file": "enemy-heavy.jpg",
+      "file": "enemy-heavy.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 48285
@@ -834,7 +834,7 @@
       "width": 512,
       "height": 512,
       "seed": 5254,
-      "file": "enemy-kamikaze.jpg",
+      "file": "enemy-kamikaze.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 34816
@@ -852,7 +852,7 @@
       "width": 512,
       "height": 512,
       "seed": 5261,
-      "file": "enemy-artillery.jpg",
+      "file": "enemy-artillery.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 29596
@@ -870,7 +870,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6268,
-      "file": "boss-01-jungle.jpg",
+      "file": "boss-01-jungle.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 133697
@@ -888,7 +888,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6275,
-      "file": "boss-02-city.jpg",
+      "file": "boss-02-city.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 123279
@@ -906,7 +906,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6282,
-      "file": "boss-03-cavern.jpg",
+      "file": "boss-03-cavern.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 156192
@@ -924,7 +924,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6289,
-      "file": "boss-04-military.jpg",
+      "file": "boss-04-military.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 134853
@@ -942,7 +942,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6296,
-      "file": "boss-05-desert.jpg",
+      "file": "boss-05-desert.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 113092
@@ -960,7 +960,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6303,
-      "file": "boss-06-snow.jpg",
+      "file": "boss-06-snow.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 107054
@@ -978,7 +978,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6310,
-      "file": "boss-07-factory.jpg",
+      "file": "boss-07-factory.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 122314
@@ -996,7 +996,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6317,
-      "file": "boss-08-laboratory.jpg",
+      "file": "boss-08-laboratory.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 134679
@@ -1014,7 +1014,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6324,
-      "file": "boss-09-spaceship.jpg",
+      "file": "boss-09-spaceship.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 78478
@@ -1032,7 +1032,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6331,
-      "file": "boss-10-nucleus-phase1.jpg",
+      "file": "boss-10-nucleus-phase1.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 62349
@@ -1050,7 +1050,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6338,
-      "file": "boss-10-nucleus-phase2.jpg",
+      "file": "boss-10-nucleus-phase2.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 107301
@@ -1068,7 +1068,7 @@
       "width": 1024,
       "height": 768,
       "seed": 6345,
-      "file": "boss-10-nucleus-phase3.jpg",
+      "file": "boss-10-nucleus-phase3.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 163121
@@ -1086,7 +1086,7 @@
       "width": 512,
       "height": 512,
       "seed": 7352,
-      "file": "weapon-conventional.jpg",
+      "file": "weapon-conventional.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 17819
@@ -1104,7 +1104,7 @@
       "width": 512,
       "height": 512,
       "seed": 7359,
-      "file": "weapon-multishot.jpg",
+      "file": "weapon-multishot.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 19948
@@ -1122,7 +1122,7 @@
       "width": 512,
       "height": 512,
       "seed": 7366,
-      "file": "weapon-laser.jpg",
+      "file": "weapon-laser.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 25137
@@ -1140,7 +1140,7 @@
       "width": 512,
       "height": 512,
       "seed": 7373,
-      "file": "weapon-flamethrower.jpg",
+      "file": "weapon-flamethrower.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 25867
@@ -1158,7 +1158,7 @@
       "width": 512,
       "height": 512,
       "seed": 7380,
-      "file": "weapon-rocket.jpg",
+      "file": "weapon-rocket.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 24408
@@ -1176,7 +1176,7 @@
       "width": 512,
       "height": 512,
       "seed": 8387,
-      "file": "powerup-speed.jpg",
+      "file": "powerup-speed.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 37329
@@ -1194,7 +1194,7 @@
       "width": 512,
       "height": 512,
       "seed": 8394,
-      "file": "powerup-shield.jpg",
+      "file": "powerup-shield.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 46566
@@ -1212,7 +1212,7 @@
       "width": 512,
       "height": 512,
       "seed": 8401,
-      "file": "powerup-extra-life.jpg",
+      "file": "powerup-extra-life.png",
       "status": "done",
       "modelUsed": "black-forest-labs/flux.1-schnell",
       "bytes": 23649
