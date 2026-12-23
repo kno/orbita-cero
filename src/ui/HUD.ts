@@ -76,7 +76,6 @@ export class HUDScene extends BaseScene {
 
   create(): void {
     const gameState = this.getGameState();
-    this.cameras.main.setBackgroundColor('#000000');
 
     this.livesText = this.add
       .text(16, 12, '', titleStyle(26, COLORS.heart))
