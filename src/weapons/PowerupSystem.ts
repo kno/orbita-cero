@@ -23,6 +23,9 @@ export type PowerupSpriteFactory = (
   y: number,
 ) => Phaser.GameObjects.GameObject | null;
 
+/** Display size (px) for pickup sprites, shared with LevelScene weapon pickups. */
+export const PICKUP_DISPLAY_SIZE = 44;
+
 const FALLBACK_COLORS: Record<PowerupId, number> = {
   speed: 0x22d3ee,
   shield: 0x60a5fa,
@@ -142,12 +145,12 @@ function defaultPowerupSpriteFactory(
 ): Phaser.GameObjects.GameObject {
   const textureKey = `powerup-${powerupId}`;
   if (scene.textures.exists(textureKey)) {
-    return scene.add.image(x, y, textureKey).setInteractive();
+    return scene.add.image(x, y, textureKey).setDisplaySize(PICKUP_DISPLAY_SIZE, PICKUP_DISPLAY_SIZE).setInteractive();
   }
   // Fallback until T13 wires preload of powerup textures: a glowing
   // coloured rectangle labelled by the definition's Spanish name.
   return scene.add
-    .rectangle(x, y, 28, 28, FALLBACK_COLORS[powerupId])
+    .rectangle(x, y, PICKUP_DISPLAY_SIZE, PICKUP_DISPLAY_SIZE, FALLBACK_COLORS[powerupId])
     .setInteractive()
     .setData('powerupId', powerupId)
     .setData('powerupName', POWERUP_DEFINITIONS[powerupId].displayName);

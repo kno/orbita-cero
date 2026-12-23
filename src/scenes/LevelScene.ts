@@ -16,7 +16,7 @@ import { InputManager } from '../core/InputManager';
 import { groundCheck, makeStaticGroup, makeStaticRect, setWorldGravity } from '../core/Physics';
 import { GAME_HEIGHT, GAME_WIDTH } from '../config/constants';
 import { Player } from '../entities/Player';
-import { PowerupSystem } from '../weapons/PowerupSystem';
+import { PowerupSystem, PICKUP_DISPLAY_SIZE } from '../weapons/PowerupSystem';
 import { CheckpointSystem } from '../systems/CheckpointSystem';
 import { EnemySpawner, type SpawnSpec } from '../enemies/EnemySpawner';
 import { Enemy } from '../enemies/Enemy';
@@ -435,8 +435,8 @@ export class LevelScene extends BaseScene {
       if (pickup.kind === 'weapon') {
         const textureKey = `weapon-${pickup.weaponId}`;
         const object = this.textures.exists(textureKey)
-          ? this.add.image(pickup.x, pickup.y, textureKey).setDepth(3)
-          : this.add.rectangle(pickup.x, pickup.y, 32, 32, WEAPON_PICKUP_COLOR).setDepth(3);
+          ? this.add.image(pickup.x, pickup.y, textureKey).setDisplaySize(PICKUP_DISPLAY_SIZE, PICKUP_DISPLAY_SIZE).setDepth(3)
+          : this.add.rectangle(pickup.x, pickup.y, PICKUP_DISPLAY_SIZE, PICKUP_DISPLAY_SIZE, WEAPON_PICKUP_COLOR).setDepth(3);
         this.pickups.push({ kind: 'weapon', weaponId: pickup.weaponId, object: object as PickupState['object'] });
       } else {
         const object = this.powerupSystem.spawnPowerup(this, pickup.powerupId, pickup.x, pickup.y);
